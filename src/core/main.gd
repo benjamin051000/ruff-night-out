@@ -8,7 +8,7 @@ var minigames: Array
 var minigame  # randomly selected from ^^^
 var dogtype  # saved to check @ button press if you were correct
 
-@onready var black_fade_in: ColorRect = $BlackFadeIn
+@onready var black_fade: ColorRect = $BlackFade
 @onready var boss: Node2D = $Boss
 @onready var bouncer: Node2D = $Bouncer
 @onready var door: Node2D = $Door
@@ -52,7 +52,7 @@ func _ready() -> void:
 	)
 	
 	# Start the actual game
-	black_fade_in.visible = true
+	black_fade.visible = true
 	start_club_light($ClubLight)
 	#await get_tree().create_timer(beat_interval).timeout
 	start_club_light($ClubLight2)
@@ -87,9 +87,9 @@ func start_club_light(light: Light2D) -> void:
 func intro() -> void:
 	# Fade in
 	var fade_in := create_tween()
-	fade_in.tween_property(black_fade_in, "modulate:a", 0, 2)
+	fade_in.tween_property(black_fade, "modulate:a", 0, 2)
 	await fade_in.finished
-	black_fade_in.queue_free()
+	#black_fade.visible = false
 	
 	# Cutscene
 	door.open()
@@ -207,6 +207,9 @@ func on_endgame() -> void:
 	else:
 		$BossSpeechBubble2.on_bubble_display("Nice work! You're a good boy!", "higher")
 
+	$EndGameBtns.visible = true
+	$AcceptButton.visible = false
+	$RejectButton.visible = false
 
 func _on_accept_button_mouse_entered() -> void:
 	const icon := preload("res://assets/buttons/px_buttonletin_hover.png")
@@ -232,3 +235,30 @@ func _on_set_buttons_enabled(enabled: bool):
 	if enabled:
 		_on_accept_button_mouse_exited()
 		_on_reject_button_mouse_exited()
+
+
+func _on_restart_game_btn_mouse_entered() -> void:
+	const icon := preload("res://assets/buttons/px_buttonplayagain_hover.png")
+	$EndGameBtns/RestartGameBtn.icon = icon
+
+func _on_restart_game_btn_mouse_exited() -> void:
+	const icon := preload("res://assets/buttons/px_buttonplayagain.png")
+	$EndGameBtns/RestartGameBtn.icon = icon
+
+func _on_restart_game_btn_pressed() -> void:
+	const icon := preload("res://assets/buttons/px_buttonplayagain_click.png")
+	$EndGameBtns/RestartGameBtn.icon = icon
+	get_tree().reload_current_scene()
+
+func _on_quit_game_btn_mouse_entered() -> void:
+	const icon := preload("res://assets/buttons/px_buttonquit_hover.png")
+	$EndGameBtns/QuitGameBtn.icon = icon
+
+func _on_quit_game_btn_mouse_exited() -> void:
+	const icon := preload("res://assets/buttons/px_buttonquit.png")
+	$EndGameBtns/QuitGameBtn.icon = icon
+
+func _on_quit_game_btn_pressed() -> void:
+	const icon := preload("res://assets/buttons/px_buttonquit_click.png")
+	$EndGameBtns/QuitGameBtn.icon = icon
+	get_tree().quit()
