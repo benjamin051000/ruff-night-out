@@ -34,7 +34,8 @@ func get_random_items(count:int) -> Array:
 const bouncertext := [
 	"Hey, do you mind taking a look at this?",
 	"Tell me what you think about these items.",
-	"Quick question, what do you think of these?"
+	"Quick question, what do you think of these?",
+	"Just gonna run a few things by you real quick.",
 ]
 
 
