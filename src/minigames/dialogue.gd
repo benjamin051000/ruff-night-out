@@ -33,8 +33,18 @@ var dialogue_template := [
 	[
 		"I must say your outfit looks absolutely fetching!",
 		["Thanks! I fetched it myself!", "That’s all I need to hear, get on in there!"],
-		["Thanks! I bought it today at the store :)", "Oh… hm…"],
+		["Thanks! I bought it today at the store :)", "I've never seen *that* at Petco!"],
 	],
+	[
+		"You into sports? I'm a big tennis guy, myself. It can be hard to find a court where dogs are allowed, though.",
+		["Ain't no rule that says a dog can't play basketball!", "Haha, true that."],
+		["Oh, that's not a problem for me. Pickleball is where it's at!", "Oh... hm..."],
+	],
+	[
+		"Wow, I really dig your style!",
+		["Thanks! I really dig *digging*!", "Then you're gonna *love* the mudslide they serve here."],
+		["The only digging *I* do is with a shovel, amirite?", "If only being right was all it took to be let in."]
+	]
 ]
 var dialogue: Array
 
