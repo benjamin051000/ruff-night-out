@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://cth3e56lrund7" path="res://src/minigames/reactioncheck.tscn" id="19_pf42m"]
 [ext_resource type="Texture2D" uid="uid://tecpy81ef074" path="res://assets/buttons/px_buttonplayagain_hover.png" id="22_d4phu"]
 [ext_resource type="Texture2D" uid="uid://byyry8mwc5hty" path="res://assets/buttons/px_buttonquit.png" id="23_sq0yy"]
+[ext_resource type="Texture2D" uid="uid://ci421v2vcnwj8" path="res://assets/px_mainscene_lightmask.png" id="24_sq0yy"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_6kv4h"]
 
@@ -35,6 +36,9 @@ stream_0/stream = ExtResource("7_2in8s")
 stream_0/volume = -60.0
 stream_1/stream = ExtResource("8_7o0du")
 stream_1/volume = -60.0
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_sq0yy"]
+light_mode = 2
 
 [node name="Main" type="Node2D" unique_id=1930110823]
 script = ExtResource("1_avv2o")
@@ -252,6 +256,14 @@ icon = ExtResource("23_sq0yy")
 flat = true
 icon_alignment = 1
 expand_icon = true
+
+[node name="PxMainsceneLightmask" type="Sprite2D" parent="." unique_id=102393045]
+modulate = Color(0.039215688, 0.039215688, 0.039215688, 1)
+light_mask = 2
+material = SubResource("CanvasItemMaterial_sq0yy")
+scale = Vector2(10, 10)
+texture = ExtResource("24_sq0yy")
+centered = false
 
 [connection signal="mouse_entered" from="AcceptButton" to="." method="_on_accept_button_mouse_entered"]
 [connection signal="mouse_exited" from="AcceptButton" to="." method="_on_accept_button_mouse_exited"]
