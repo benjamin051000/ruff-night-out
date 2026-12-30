@@ -40,6 +40,7 @@ stream_1/volume = -60.0
 script = ExtResource("1_avv2o")
 
 [node name="BlackFade" type="ColorRect" parent="." unique_id=1702087831]
+visible = false
 z_index = 100
 offset_right = 2250.0
 offset_bottom = 1110.0
