@@ -73,13 +73,13 @@ func make_name(dogtype):
 		return name
 
 var real_paw = [preload("res://assets/minigame/dogpaw2.png"), preload("res://assets/minigame/dogpaw.png")]
-var fake_paw = [preload("res://assets/minigame/fakepaw.png"), preload("res://assets/minigame/catpaw.png")]
+var fake_paw = [preload("res://assets/minigame/fakepaw.png"), preload("res://assets/minigame/catpaw.png"), preload("res://assets/minigame/crayonpaw.png")]
 
 func make_pawprint(dogtype):
 	if dogtype == Global.DogType.REAL:
 		$Pawprint.texture = real_paw[randi_range(0,1)]
 	else:
-		$Pawprint.texture = fake_paw[randi_range(0,1)]
+		$Pawprint.texture = fake_paw[randi_range(0,2)]
 
 
 func start_minigame(dogtype):

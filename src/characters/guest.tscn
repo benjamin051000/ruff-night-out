@@ -7,17 +7,23 @@
 [ext_resource type="Texture2D" uid="uid://etu6urfak8m5" path="res://assets/guest/px_doginline_light_00.png" id="4_wvs0s"]
 [ext_resource type="Texture2D" uid="uid://ccy7nejw31hf2" path="res://assets/guest/px_doginline_light_01.png" id="5_7hjdx"]
 [ext_resource type="Texture2D" uid="uid://cd6j5cstvhofv" path="res://assets/guest/marigold/px_customdoggo01_00.png" id="6_7d36e"]
-[ext_resource type="Texture2D" uid="uid://d07qfgq4le3ht" path="res://assets/guest/taro/px_customdoggo00_00.png" id="6_a8n0b"]
-[ext_resource type="Texture2D" uid="uid://dctkksf6rlre8" path="res://assets/guest/taro/px_customdoggo00_01.png" id="7_7l53q"]
+[ext_resource type="Texture2D" uid="uid://d07qfgq4le3ht" path="res://assets/guest/kumo/px_customdoggo00_00.png" id="6_a8n0b"]
+[ext_resource type="Texture2D" uid="uid://dctkksf6rlre8" path="res://assets/guest/kumo/px_customdoggo00_01.png" id="7_7l53q"]
 [ext_resource type="Texture2D" uid="uid://mf3l1qkskjww" path="res://assets/guest/marigold/px_customdoggo01_01.png" id="7_luqnn"]
 [ext_resource type="Texture2D" uid="uid://bqkas343wc31n" path="res://assets/guest/marigold/px_customdoggo01dark_00.png" id="8_5hvmh"]
-[ext_resource type="Texture2D" uid="uid://g8gwl87l2j6q" path="res://assets/guest/taro/px_customdoggo00dark_00.png" id="8_763hq"]
-[ext_resource type="Texture2D" uid="uid://olhy83cx1cb2" path="res://assets/guest/taro/px_customdoggo00dark_01.png" id="9_8rniy"]
+[ext_resource type="Texture2D" uid="uid://g8gwl87l2j6q" path="res://assets/guest/kumo/px_customdoggo00dark_00.png" id="8_763hq"]
+[ext_resource type="Texture2D" uid="uid://olhy83cx1cb2" path="res://assets/guest/kumo/px_customdoggo00dark_01.png" id="9_8rniy"]
 [ext_resource type="Texture2D" uid="uid://b1axj85labqqj" path="res://assets/guest/marigold/px_customdoggo01dark_01.png" id="9_by1j1"]
 [ext_resource type="Texture2D" uid="uid://bgteqd8b6u17s" path="res://assets/guest/marigold/px_customdoggo01light_00.png" id="10_5slii"]
-[ext_resource type="Texture2D" uid="uid://d1m31wnrw4isj" path="res://assets/guest/taro/px_customdoggo00light_00.png" id="10_8gnq5"]
+[ext_resource type="Texture2D" uid="uid://d1m31wnrw4isj" path="res://assets/guest/kumo/px_customdoggo00light_00.png" id="10_8gnq5"]
 [ext_resource type="Texture2D" uid="uid://dyitcpii3qfuf" path="res://assets/guest/marigold/px_customdoggo01light_01.png" id="11_81ruc"]
-[ext_resource type="Texture2D" uid="uid://dd5ymmp46f2x2" path="res://assets/guest/taro/px_customdoggo00light_01.png" id="11_kt8cf"]
+[ext_resource type="Texture2D" uid="uid://dd5ymmp46f2x2" path="res://assets/guest/kumo/px_customdoggo00light_01.png" id="11_kt8cf"]
+[ext_resource type="Texture2D" uid="uid://bp7iekwdieycw" path="res://assets/guest/taro/px_customdoggo02_00.png" id="18_c3bnd"]
+[ext_resource type="Texture2D" uid="uid://c5i0accd4cuno" path="res://assets/guest/taro/px_customdoggo02_01.png" id="19_qm6bs"]
+[ext_resource type="Texture2D" uid="uid://b3wy3bbnunbte" path="res://assets/guest/taro/px_customdoggo02dark_00.png" id="20_3yk7o"]
+[ext_resource type="Texture2D" uid="uid://b04748xpcnn6k" path="res://assets/guest/taro/px_customdoggo02dark_01.png" id="21_ngeca"]
+[ext_resource type="Texture2D" uid="uid://bqsbjk06rwoa8" path="res://assets/guest/taro/px_customdoggo02light_00.png" id="22_lw1ro"]
+[ext_resource type="Texture2D" uid="uid://chqemg3mn85rs" path="res://assets/guest/taro/px_customdoggo02light_01.png" id="23_ybl23"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_liimr"]
 animations = [{
@@ -31,6 +37,39 @@ animations = [{
 "loop": 1,
 "name": &"dark",
 "speed": 3.88
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_a8n0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7l53q")
+}],
+"loop": 1,
+"name": &"kumo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_763hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8rniy")
+}],
+"loop": 1,
+"name": &"kumo_dark",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_8gnq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kt8cf")
+}],
+"loop": 1,
+"name": &"kumo_light",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -78,10 +117,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("6_a8n0b")
+"texture": ExtResource("18_c3bnd")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_7l53q")
+"texture": ExtResource("19_qm6bs")
 }],
 "loop": 1,
 "name": &"taro",
@@ -89,10 +128,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("8_763hq")
+"texture": ExtResource("20_3yk7o")
 }, {
 "duration": 1.0,
-"texture": ExtResource("9_8rniy")
+"texture": ExtResource("21_ngeca")
 }],
 "loop": 1,
 "name": &"taro_dark",
@@ -100,10 +139,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("10_8gnq5")
+"texture": ExtResource("22_lw1ro")
 }, {
 "duration": 1.0,
-"texture": ExtResource("11_kt8cf")
+"texture": ExtResource("23_ybl23")
 }],
 "loop": 1,
 "name": &"taro_light",
@@ -115,7 +154,7 @@ script = ExtResource("1_0lvjc")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1811732360]
 sprite_frames = SubResource("SpriteFrames_liimr")
-animation = &"marigold_dark"
+animation = &"taro"
 
 [node name="SpeechBubble" parent="." unique_id=441492960 instance=ExtResource("2_rmeho")]
 visible = false

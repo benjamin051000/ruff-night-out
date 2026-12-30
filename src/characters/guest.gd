@@ -5,7 +5,7 @@ extends Node2D
 var rand_minigame
 var dialogue
 
-enum SpriteType {TARO, MARIGOLD}
+enum SpriteType {KUMO, MARIGOLD, TARO}
 var sprite_type: SpriteType
 
 var in_queue := false
@@ -51,19 +51,29 @@ func enter_door() -> void:
 func set_sprite(type): 
 	match type:
 		"dark":
-			sprite.play("dark")
+			match sprite_type:
+				SpriteType.KUMO:
+					sprite.play("kumo_dark")
+				SpriteType.MARIGOLD:
+					sprite.play("marigold_dark")
+				SpriteType.TARO:
+					sprite.play("taro_dark")
 		"light":
 			match sprite_type:
-				SpriteType.TARO:
-					sprite.play("taro_light")
+				SpriteType.KUMO:
+					sprite.play("kumo_light")
 				SpriteType.MARIGOLD:
 					sprite.play("marigold_light")
+				SpriteType.TARO:
+					sprite.play("taro_light")
 		"full":
 			match sprite_type:
-				SpriteType.TARO:
-					sprite.play("taro")
+				SpriteType.KUMO:
+					sprite.play("kumo")
 				SpriteType.MARIGOLD:
 					sprite.play("marigold")
+				SpriteType.TARO:
+					sprite.play("taro")
 
 func _ready() -> void:
 	if  randf() >= Global.FAKE_RATE:
@@ -71,7 +81,7 @@ func _ready() -> void:
 	else:
 		dogtype = Global.DogType.FAKE
 	
-	sprite_type = randi_range(0, 1) as SpriteType  # TODO get enum size -_-
+	sprite_type = randi_range(0, 2) as SpriteType  # TODO get enum size -_-
 	set_sprite("dark")
 	#need to talk in the speech bubble depending on dogtype
 	#dialogue = talk(dogtype)
